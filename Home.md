@@ -7,7 +7,6 @@ CopySign is a Paper / Folia plugin that lets players copy and paste sign text, c
 ## Documentation
 
 | | |
-|---|---|
 | [Installation](Installation) | Download, install dependencies, get the plugin running |
 | [Commands](Commands) | Every `/copysign` command and its arguments |
 | [Permissions](Permissions) | Every permission node and what it gates |
