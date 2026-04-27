@@ -8,7 +8,6 @@
 | **Server software** | Paper, Folia, or compatible forks (Purpur, etc.) |
 | **Java** | 21 or newer |
 | **Required dependency** | [NBT-API](https://www.spigotmc.org/resources/nbt-api.7939/) v2.15.1+ |
-| **Optional dependency** | [WorldGuard](https://enginehub.org/worldguard) — for region protection |
 
 ## Step 1 — Install dependencies
 
